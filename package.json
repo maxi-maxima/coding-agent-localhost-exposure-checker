@@ -1,0 +1,25 @@
+{
+  "name": "coding-agent-localhost-exposure-checker",
+  "version": "0.1.0",
+  "description": "Find AI coding-agent dev servers that are listening beyond localhost.",
+  "type": "module",
+  "bin": {
+    "coding-agent-localhost-exposure-checker": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node src/cli.js --input examples/netstat.txt --format json"
+  },
+  "keywords": [
+    "ai-agents",
+    "developer-tools",
+    "localhost",
+    "dev-server",
+    "security",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}
